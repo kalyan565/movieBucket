@@ -1,142 +1,162 @@
 [
   {
     "id": 1,
-    "title": "Dark Storm",
-    "image": "1.jpg",
-    "genre": "drama",
-    "rating": "8.3"
+    "title": "Iron Man",
+    "image": "default.jpg",
+    "wikiPage": "Iron Man (2008 film)",
+    "genre": "Superhero",
+    "rating": "7.9"
   },
   {
     "id": 2,
-    "title": "Whisper of Fate",
-    "image": "2.jpg",
-    "genre": "fantasy",
-    "rating": "7.7"
+    "title": "The Avengers",
+    "image": "default.jpg",
+    "wikiPage": "The Avengers (2012 film)",
+    "genre": "Superhero",
+    "rating": "8.0"
   },
   {
     "id": 3,
-    "title": "Beyond the Edge",
-    "image": "3.jpg",
-    "genre": "horror",
-    "rating": "6.3"
+    "title": "Guardians of the Galaxy",
+    "image": "default.jpg",
+    "wikiPage": "Guardians of the Galaxy (film)",
+    "genre": "Sci-Fi",
+    "rating": "8.0"
   },
   {
     "id": 4,
-    "title": "Lost in Shadows",
-    "image": "4.jpg",
-    "genre": "action",
-    "rating": "9.3"
+    "title": "Captain America: Civil War",
+    "image": "default.jpg",
+    "wikiPage": "Captain America: Civil War",
+    "genre": "Superhero",
+    "rating": "7.8"
   },
   {
     "id": 5,
-    "title": "Echoes of Power",
-    "image": "5.jpg",
-    "genre": "fantasy",
-    "rating": "6.9"
+    "title": "Doctor Strange",
+    "image": "default.jpg",
+    "wikiPage": "Doctor Strange (2016 film)",
+    "genre": "Fantasy",
+    "rating": "7.5"
   },
   {
     "id": 6,
-    "title": "Grim Reckoning",
-    "image": "6.jpg",
-    "genre": "drama",
-    "rating": "8.4"
+    "title": "Thor: Ragnarok",
+    "image": "default.jpg",
+    "wikiPage": "Thor: Ragnarok",
+    "genre": "Superhero",
+    "rating": "7.9"
   },
   {
     "id": 7,
-    "title": "Fury's Flight",
-    "image": "7.jpg",
-    "genre": "action",
-    "rating": "9.8"
+    "title": "Black Panther",
+    "image": "default.jpg",
+    "wikiPage": "Black Panther (film)",
+    "genre": "Superhero",
+    "rating": "7.3"
   },
   {
     "id": 8,
-    "title": "Path of the Forgotten",
-    "image": "8.jpg",
-    "genre": "action",
-    "rating": "7.2"
-  },
-  {
-    "id": 9,
-    "title": "Nightmare's Threshold",
-    "image": "9.jpg",
-    "genre": "horror",
-    "rating": "1.7"
-  },
-  {
-    "id": 10,
-    "title": "Eternal Hunt",
-    "image": "10.jpg",
-    "genre": "fantasy",
-    "rating": "7.5"
-  },
-  {
-    "id": 11,
-    "title": "Legacy of the Void",
-    "image": "11.jpg",
-    "genre": "action",
-    "rating": "8.5"
-  },
-  {
-    "id": 12,
-    "title": "Shadow's Crescent",
-    "image": "12.jpg",
-    "genre": "horror",
-    "rating": "7.5"
-  },
-  {
-    "id": 13,
-    "title": "Crimson Dawn",
-    "image": "13.jpg",
-    "genre": "fantasy",
+    "title": "Avengers: Infinity War",
+    "image": "default.jpg",
+    "wikiPage": "Avengers: Infinity War",
+    "genre": "Superhero",
     "rating": "8.4"
   },
   {
+    "id": 9,
+    "title": "Avengers: Endgame",
+    "image": "default.jpg",
+    "wikiPage": "Avengers: Endgame",
+    "genre": "Superhero",
+    "rating": "8.4"
+  },
+  {
+    "id": 10,
+    "title": "Spider-Man: No Way Home",
+    "image": "default.jpg",
+    "wikiPage": "Spider-Man: No Way Home",
+    "genre": "Superhero",
+    "rating": "8.2"
+  },
+  {
+    "id": 11,
+    "title": "Stranger Things",
+    "image": "default.jpg",
+    "wikiPage": "Stranger Things",
+    "genre": "Sci-Fi",
+    "rating": "8.6"
+  },
+  {
+    "id": 12,
+    "title": "The Crown",
+    "image": "default.jpg",
+    "wikiPage": "The Crown (TV series)",
+    "genre": "Drama",
+    "rating": "8.6"
+  },
+  {
+    "id": 13,
+    "title": "Dark",
+    "image": "default.jpg",
+    "wikiPage": "Dark (TV series)",
+    "genre": "Sci-Fi",
+    "rating": "8.7"
+  },
+  {
     "id": 14,
-    "title": "Silent Kingdom",
-    "image": "14.jpg",
-    "genre": "fantasy",
-    "rating": "6.5"
+    "title": "Narcos",
+    "image": "default.jpg",
+    "wikiPage": "Narcos",
+    "genre": "Crime",
+    "rating": "8.8"
   },
   {
     "id": 15,
-    "title": "Mystic Rite",
-    "image": "15.jpg",
-    "genre": "fantasy",
-    "rating": "9.8"
+    "title": "Money Heist",
+    "image": "default.jpg",
+    "wikiPage": "Money Heist",
+    "genre": "Crime",
+    "rating": "8.2"
   },
   {
     "id": 16,
-    "title": "Reign of the Lost",
-    "image": "16.jpg",
-    "genre": "horror",
-    "rating": "9.1"
+    "title": "Squid Game",
+    "image": "default.jpg",
+    "wikiPage": "Squid Game",
+    "genre": "Thriller",
+    "rating": "8.0"
   },
   {
     "id": 17,
-    "title": "Timeless Myth",
-    "image": "17.jpg",
-    "genre": "drama",
-    "rating": "4.0"
+    "title": "Wednesday",
+    "image": "default.jpg",
+    "wikiPage": "Wednesday (TV series)",
+    "genre": "Fantasy",
+    "rating": "8.0"
   },
   {
     "id": 18,
-    "title": "Oath of the Fallen",
-    "image": "18.jpg",
-    "genre": "fantasy",
-    "rating": "6.3"
+    "title": "The Queen's Gambit",
+    "image": "default.jpg",
+    "wikiPage": "The Queen's Gambit (miniseries)",
+    "genre": "Drama",
+    "rating": "8.5"
   },
   {
     "id": 19,
-    "title": "Veil of Night",
-    "image": "19.jpg",
-    "genre": "drama",
-    "rating": "9.5"
+    "title": "Mindhunter",
+    "image": "default.jpg",
+    "wikiPage": "Mindhunter (TV series)",
+    "genre": "Crime",
+    "rating": "8.6"
   },
   {
     "id": 20,
-    "title": "Guardians of Twilight",
-    "image": "20.jpg",
-    "genre": "horror",
-    "rating": "7.4"
+    "title": "Arcane",
+    "image": "default.jpg",
+    "wikiPage": "Arcane (TV series)",
+    "genre": "Animation",
+    "rating": "9.0"
   }
 ]
