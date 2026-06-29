@@ -1,71 +1,336 @@
-# Getting Started with Create React App
+# 🎬 MovieBucket
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+MovieBucket is a React-based movie browsing application that allows users to search, filter, and manage their personal watchlist. The application demonstrates the fundamentals of React, component-based architecture, routing, and state management.
+MovieBucket URL : 
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+- 🔍 Search movies by title
+- 🎭 Filter movies by genre
+- ⭐ Filter movies based on rating
+- ❤️ Add or remove movies from a Watchlist
+- 🧭 Navigate between Home and Watchlist using React Router
+- 📱 Responsive and clean UI
+- 🖼️ Default image fallback for missing posters
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Technologies Used
 
-### `npm test`
+- React.js
+- React Router DOM
+- JavaScript (ES6+)
+- HTML5
+- CSS3
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 📚 React Concepts Used
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 1. Functional Components
+The application is built entirely using React Functional Components.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Examples:
+- App
+- Header
+- Footer
+- MoviesGrid
+- MovieCard
+- WatchList
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+### 2. JSX
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Used JSX to create reusable UI components.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```jsx
+<MovieCard
+    movie={movie}
+    isWatchListed={watchList.includes(movie.id)}
+    toggleWatchList={toggleWatchList}
+/>
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 3. Props
 
-## Learn More
+Data is passed from parent components to child components using props.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Example:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- movies
+- watchList
+- toggleWatchList
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 4. useState Hook
 
-### Analyzing the Bundle Size
+Used for managing application state.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```javascript
+const [movies, setMovies] = useState([]);
+const [watchList, setWatchList] = useState([]);
+const [searchTerm, setSearchTerm] = useState("");
+const [genre, setGenre] = useState("All genres");
+const [rating, setRating] = useState("All");
+```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 5. useEffect Hook
 
-### Advanced Configuration
+Used to fetch movie data from the local JSON file after the component renders.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```javascript
+useEffect(() => {
+    fetch(`${process.env.PUBLIC_URL}/movies.json`)
+        .then(response => response.json())
+        .then(data => setMovies(data));
+}, []);
+```
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### 6. Event Handling
 
-### `npm run build` fails to minify
+Implemented various event handlers.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-"# movieBucket" 
+- onClick
+- onChange
+- onError
+
+Examples:
+
+- Search input
+- Rating filter
+- Genre filter
+- Watchlist toggle
+- Image fallback
+
+---
+
+### 7. Conditional Rendering
+
+Used conditional rendering for:
+
+- Watchlist status
+- Rating colors
+- Button labels
+
+Example:
+
+```jsx
+{isWatchListed ? "In Watchlist" : "Add to Watchlist"}
+```
+
+---
+
+### 8. Rendering Lists
+
+Used the JavaScript map() method to render movie cards dynamically.
+
+```javascript
+filteredMovies.map(movie => (
+    <MovieCard />
+))
+```
+
+---
+
+### 9. Array Methods
+
+Implemented several JavaScript array methods.
+
+- map()
+- filter()
+- includes()
+
+Examples:
+
+- Search movies
+- Filter by rating
+- Filter by genre
+- Manage watchlist
+
+---
+
+### 10. React Router
+
+Implemented client-side routing using React Router.
+
+Routes:
+
+- Home
+- WatchList
+
+Components used:
+
+- HashRouter
+- Routes
+- Route
+- Link
+
+---
+
+### 11. State Lifting
+
+The watchlist state is maintained in the App component and shared across child components using props.
+
+```
+App
+│
+├── MoviesGrid
+│      └── MovieCard
+│
+└── WatchList
+```
+
+---
+
+### 12. Component Reusability
+
+The MovieCard component is reused in both:
+
+- Home Page
+- WatchList Page
+
+---
+
+### 13. Filtering Logic
+
+Implemented multiple filters simultaneously.
+
+- Search by movie title
+- Filter by genre
+- Filter by rating
+
+---
+
+### 14. Image Error Handling
+
+Implemented a fallback image when a movie poster is unavailable.
+
+```jsx
+onError={handleError}
+```
+
+---
+
+### 15. Dynamic CSS
+
+Applied CSS classes dynamically based on movie ratings.
+
+```javascript
+getRatingClass(movie.rating)
+```
+
+---
+
+## 📂 Project Structure
+
+```
+moviebucket
+│
+├── public
+│   ├── images
+│   ├── movies.json
+│   └── index.html
+│
+├── src
+│   ├── components
+│   │   ├── Header.js
+│   │   ├── Footer.js
+│   │   ├── MovieCard.js
+│   │   ├── MoviesGrid.js
+│   │   └── WatchList.js
+│   │
+│   ├── App.js
+│   ├── styles.css
+│   └── index.js
+│
+├── package.json
+└── README.md
+```
+
+---
+
+## ▶️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/your-username/moviebucket.git
+```
+
+Navigate to the project
+
+```bash
+cd moviebucket
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the application
+
+```bash
+npm start
+```
+
+Build the application
+
+```bash
+npm run build
+```
+
+Deploy to GitHub Pages
+
+```bash
+npm run deploy
+```
+
+---
+
+## 🎯 Learning Outcomes
+
+This project demonstrates:
+
+- React Functional Components
+- Hooks (useState & useEffect)
+- Component Reusability
+- Props
+- State Management
+- React Router
+- Conditional Rendering
+- Dynamic Rendering
+- Event Handling
+- Filtering & Searching
+- Responsive UI Design
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of:
+
+- Home Page
+- Search Feature
+- Filter by Genre
+- Filter by Rating
+- WatchList Page
+
+---
+
+## 👨‍💻 Author
+
+**Sai Kalyan**
+
+React Developer | Java Developer
