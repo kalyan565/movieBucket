@@ -1,7 +1,8 @@
 # 🎬 MovieBucket
 
 MovieBucket is a React-based movie browsing application that allows users to search, filter, and manage their personal watchlist. The application demonstrates the fundamentals of React, component-based architecture, routing, and state management.
-MovieBucket URL : 
+
+MovieBucket URL : https://kalyan565.github.io/movieBucket/
 
 ---
 
